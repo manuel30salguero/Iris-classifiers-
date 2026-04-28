@@ -15,4 +15,4 @@ This repository contains the implementation of a comparative study of three mach
 KNN achieved the highest accuracy, although no statistically significant differences were found between the models.
 
 ## Author
-Manuel Elías Salguero
+Manuel Elías Salguero Fernández
